@@ -32,6 +32,13 @@ On Host Computer:
 $ mkdir ~/var-fslc-yocto
 $ ./run.sh -w ~/var-fslc-yocto
 ```
+
+If you want to map additional directories, e.g. for repository SSH access or AWS access, you can do the following
+
+```
+./run.sh -w ~/var-fslc-yocto -v /home/user/.aws:/home/vari/.aws -v /home/user/.ssh:/home/vari/.ssh
+```
+
 You're now running in a container with all build dependencies, and can build as normal.
 
 Yocto Example:
